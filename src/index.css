@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Playfair Display", "Merriweather", serif;
+}
+
+:root {
+  --color-primary-white: #fafafa;
+  --color-text-dark: #1a1a1a;
+  --color-accent-wood: #8b5a2b;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-primary-white);
+  color: var(--color-text-dark);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
