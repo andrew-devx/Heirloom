@@ -30,6 +30,9 @@ export default function Hero() {
                     src="/hero.png"
                     alt="Solid oak joinery in a sun-drenched dining room"
                     className="w-full h-full object-cover object-center"
+                    fetchPriority="high"
+                    loading="eager"
+                    decoding="sync"
                 />
                 {/* Dark overlay for text legibility */}
                 <div className="absolute inset-0 bg-black/60"></div>
