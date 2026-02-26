@@ -10,18 +10,18 @@ export default function UniqueMechanism() {
                 <div className="grid lg:grid-cols-2 gap-16 xl:gap-24 items-center">
 
                     {/* Visual Side (Mockup of 3D Exploded View) */}
-                    <motion.div 
-                        className="relative aspect-square max-w-md mx-auto lg:max-w-full lg:mx-0 bg-gradient-to-tr from-gray-800 to-gray-700 rounded-full flex items-center justify-center p-12 shadow-[0_0_60px_rgba(0,0,0,0.5)] isolation-auto"
+                    <motion.div
+                        className="relative aspect-square w-full sm:max-w-md mx-auto lg:max-w-full lg:mx-0 bg-gradient-to-tr from-gray-800 to-gray-700 rounded-full flex items-center justify-center p-6 sm:p-12 shadow-[0_0_60px_rgba(0,0,0,0.5)] isolation-auto overflow-hidden sm:overflow-visible"
                         initial={{ opacity: 0, scale: 0.8 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 1, ease: "easeOut" }}
                     >
-                        <div className="absolute inset-0 border border-gray-600 rounded-full animate-[spin_60s_linear_infinite]"></div>
-                        <div className="absolute inset-8 border border-gray-600 border-dashed rounded-full animate-[spin_40s_linear_infinite_reverse]"></div>
+                        <div className="absolute inset-0 sm:inset-0 border border-gray-600 rounded-full animate-[spin_60s_linear_infinite]"></div>
+                        <div className="absolute inset-4 sm:inset-8 border border-gray-600 border-dashed rounded-full animate-[spin_40s_linear_infinite_reverse]"></div>
 
                         {/* The "Joint" Graphics */}
-                        <div className="relative w-full h-full flex items-center justify-center">
+                        <div className="relative w-full h-full flex flex-col sm:flex-row items-center justify-center scale-75 sm:scale-100">
                             <div className="absolute w-1/3 h-5/6 bg-amber-900/80 backdrop-blur-sm rounded-t border-t border-r border-l border-amber-700/50 shadow-2xl skew-x-[-15deg] transform -translate-y-12 translate-x-12 z-20 group hover:-translate-y-16 hover:translate-x-16 transition-transform duration-700">
                                 {/* Lines simulating wood grain */}
                                 <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent,transparent_2px,rgba(255,255,255,0.05)_2px,rgba(255,255,255,0.05)_4px)] mix-blend-overlay"></div>
@@ -39,7 +39,7 @@ export default function UniqueMechanism() {
                             <div className="absolute w-24 h-px bg-gradient-to-r from-transparent to-amber-400 -translate-y-2 -translate-x-12 -rotate-12"></div>
                         </div>
 
-                        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-gray-900/80 px-4 py-2 rounded-full text-xs text-amber-200 tracking-widest uppercase backdrop-blur-xl border border-gray-700">
+                        <div className="absolute bottom-2 sm:bottom-4 left-1/2 -translate-x-1/2 bg-gray-900/80 px-4 py-2 rounded-full text-[10px] sm:text-xs text-amber-200 tracking-widest uppercase backdrop-blur-xl border border-gray-700 whitespace-nowrap">
                             Interactive 3D View
                         </div>
                     </motion.div>
