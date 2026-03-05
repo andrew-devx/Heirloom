@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
 export default function Hero() {
@@ -70,13 +71,13 @@ export default function Hero() {
                     variants={itemVariants}
                     className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
                 >
-                    <a
-                        href="#shop"
-                        className="w-full sm:w-auto px-8 py-4 bg-white text-gray-900 rounded-sm font-semibold uppercase tracking-wider text-sm hover:bg-gray-100 transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5"
+                    <Link
+                        to="/shop"
+                        className="min-w-[220px] px-8 py-4 bg-white text-gray-900 rounded-sm font-semibold uppercase tracking-wider text-sm hover:bg-gray-100 transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5 text-center"
                     >
                         Build My Family Legacy
-                    </a>
-                    <button className="w-full sm:w-auto px-8 py-4 bg-transparent border border-white text-white rounded-sm font-semibold uppercase tracking-wider text-sm hover:bg-white/10 transition-all duration-300 flex items-center justify-center gap-2 backdrop-blur-sm">
+                    </Link>
+                    <button className="min-w-[220px] px-8 py-4 bg-transparent border border-white text-white rounded-sm font-semibold uppercase tracking-wider text-sm hover:bg-white/10 transition-all duration-300 flex items-center justify-center gap-2 backdrop-blur-sm">
                         <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
                             <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clipRule="evenodd" />
                         </svg>
